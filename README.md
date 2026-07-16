@@ -1,1 +1,1 @@
-DevOps Test Project Author: Kirti Anurag
+Status: Completed README.md.
